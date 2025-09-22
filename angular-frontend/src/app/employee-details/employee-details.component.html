@@ -1,0 +1,25 @@
+<h3> View Account holder Details</h3>
+<br><br>
+<div>
+    <div>
+        <label> <b> Account No: </b></label> {{employee.id}}
+    </div>
+    <div>
+        <label> <b> First Name: </b></label> {{employee.firstName}}
+    </div>
+    <div>
+        <label> <b> Last Name: </b></label> {{employee.lastName}}
+    </div>
+    <div>
+        <label> <b> Email Id: </b></label> {{employee.emailId}}
+    </div>
+    <div>
+        <label> <b> Balance: </b></label> {{employee.balance}}
+    </div>
+    <div>
+    <button (click) = "redirectToDepositPage(employee.id)" class = "btn btn-info" style="margin-left: 10px"> Deposit</button>
+    <button (click) = "redirectToWithDrawPage(employee.id)" class = "btn btn-info" style="margin-left: 10px"> Withdraw</button>
+
+    </div>
+
+</div>

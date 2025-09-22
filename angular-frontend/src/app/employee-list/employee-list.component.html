@@ -1,0 +1,27 @@
+<h2> Account holders List</h2>
+<br>
+<table class = "table table-striped">
+    <thead>
+        <tr>
+            <th> Account No</th>
+            <th> First Name </th>
+            <th> Last Name </th>
+            <th> Email Id</th>
+            <th> Actions </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor = "let employee of employees" >
+            <td><b style="color: #010b0ef6;"> {{ employee.id }} </b></td>
+            <td><b style="color: #010007;"> {{ employee.firstName }} </b></td>
+            <td><b style="color: #010007;">{{ employee.lastName }} </b></td>
+            <td><b style="color: #010007">{{ employee.emailId }} </b></td>
+            
+            <td>
+                <button (click) = "updateEmployee(employee.id)" class = "btn btn-info"> Update</button>
+                <button (click) = "deleteEmployee(employee.id)" class = "btn btn-danger" style="margin-left: 10px"> Delete</button>
+                <button (click) = "employeeDetails(employee.id)" class = "btn btn-info" style="margin-left: 10px"> View</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
